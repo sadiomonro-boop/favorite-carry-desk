@@ -1,0 +1,7 @@
+__pycache__/
+output/
+*.tmp
+*.log
+state.json
+predicted-agent.json
+.env
